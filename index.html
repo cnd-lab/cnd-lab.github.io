@@ -202,6 +202,11 @@
       box-shadow: 0 12px 30px rgba(0,0,0,0.08);
     }
 
+    .lab-media-news {
+      max-width: 760px;
+      margin: 16px auto 24px;
+    }
+
     .lab-media-card video,
     .lab-media-card img {
       display: block;
@@ -618,6 +623,14 @@
 
     <section id="lab">
       <h2>Our Lab</h2>
+
+      <figure class="lab-media-card lab-media-news">
+        <video controls playsinline preload="metadata" aria-labelledby="lab-news-caption">
+          <source src="video/urkl-cctv-interview.mp4" type="video/mp4">
+          您的浏览器不支持视频播放。
+        </video>
+        <figcaption class="lab-media-title" id="lab-news-caption">实验室参加众擎URKL全球拳击赛接受央视采访</figcaption>
+      </figure>
 
       <p>
         Our lab currently hosts multiple robot platforms, including robots from
